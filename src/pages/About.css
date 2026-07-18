@@ -1,0 +1,26 @@
+.about {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+.about h1 {
+  margin-bottom: 1rem;
+}
+
+.about h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+}
+
+.about p {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.about ul {
+  padding-left: 1.25rem;
+  color: var(--color-text-muted);
+  line-height: 1.9;
+}
